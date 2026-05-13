@@ -1,0 +1,9 @@
+---
+name: LibreOffice
+category: Interactive Apps
+subcategory: Desktop Applications
+role: batch_connect
+description: |
+  Launch a [LibreOffice] GUI through a VNC session.
+
+  [LibreOffice]: https://www.libreoffice.org/
